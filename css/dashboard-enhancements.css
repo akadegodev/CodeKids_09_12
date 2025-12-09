@@ -331,7 +331,7 @@
 
 /* Iconos animados para cada tipo */
 .stat-icon-lecciones {
-    animation: page-flip 3s ease-in-out infinite;
+    animation: game-pulse 2s ease-in-out infinite;
 }
 
 .stat-icon-juegos {
@@ -339,11 +339,11 @@
 }
 
 .stat-icon-marcos {
-    animation: treasure-shake 2s ease-in-out infinite;
+    animation: game-pulse 2s ease-in-out infinite;
 }
 
 .stat-icon-tiempo {
-    animation: clock-tick 1s ease-in-out infinite;
+    animation: game-pulse 2s ease-in-out infinite;
 }
 
 /* Position the new SVG icons in the corner of each stat card */
@@ -407,20 +407,20 @@
     border: none;
     cursor: pointer;
     box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
-    transition: all 0.3s ease;
+    transition: none;
     display: inline-flex;
     align-items: center;
     gap: 10px;
 }
 
 .continue-learning-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
-    background: linear-gradient(135deg, #059669 0%, #047857 100%);
+    transform: none;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
 }
 
 .continue-learning-btn:active {
-    transform: translateY(-1px);
+    transform: none;
 }
 
 /* ============ TARJETAS DE TAREAS ============ */
